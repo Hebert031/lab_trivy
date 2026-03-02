@@ -1,0 +1,82 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+dist/
+build/
+pip-wheel-metadata/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.venv/
+venv/
+env/
+ENV/
+*.log
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+.DS_Store
+
+# =========================
+# Docker / Compose
+# =========================
+*.pid
+docker-compose.override.yml
+
+# =========================
+# Trivy / Security artifacts
+# =========================
+.trivycache/
+reports/
+sbom.cdx.json
+trivy-results.sarif
+
+# (se você criar ZIPs de artefatos)
+artifacts*.zip
+
+# =========================
+# K8s / Kind
+# =========================
+# kubeconfig local (não subir)
+kubeconfig*
+*.kubeconfig
+
+# kind state (normalmente não fica no repo, mas garantir)
+.kind/
+kind-*
+
+# =========================
+# Secrets (NUNCA subir)
+# =========================
+*.env
+.env.*
+secrets*.env
+*secret*
+*secrets*
+*.pem
+*.key
+*.crt
+*.pfx
+*.p12
+
+# =========================
+# OS / Misc
+# =========================
+Thumbs.db

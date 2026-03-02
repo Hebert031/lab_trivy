@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: sec-lab-app
+  labels:
+    app: sec-lab-app
+spec:
+  selector:
+    app: sec-lab-app
+  ports:
+    - name: http
+      port: 80
+      targetPort: 5000
+  type: ClusterIP

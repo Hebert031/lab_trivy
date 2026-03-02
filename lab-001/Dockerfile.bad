@@ -1,0 +1,9 @@
+FROM ubuntu:18.04
+
+# RUIM: instala pacote e não limpa cache; base antiga
+RUN apt-get update && apt-get install -y sudo curl
+
+# RUIM: fica como root
+USER root
+
+CMD ["bash", "-lc", "id && sleep infinity"]
